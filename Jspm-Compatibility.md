@@ -1,4 +1,4 @@
-List of jspm version ranges with macthing jspm-git version ranges
+List of jspm version ranges with matching jspm-git version ranges
 
 | jspm          | jspm-git          |
 | ------------- | ----------------- |
